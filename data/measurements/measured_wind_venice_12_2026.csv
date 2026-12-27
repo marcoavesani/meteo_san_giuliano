@@ -3155,3 +3155,5 @@ time_measured,wind_speed_measured,wind_gust_measured,wind_direction_measured,win
 2026-12-27 16:15:00,0.0,1.8,WNW,300
 2026-12-27 16:20:00,0.0,1.8,WNW,300
 2026-12-27 16:25:00,0.0,1.8,NW,307
+2026-12-27 16:30:00,1.8,2.5,NNW,335
+2026-12-27 16:35:00,2.5,3.5,N,355
