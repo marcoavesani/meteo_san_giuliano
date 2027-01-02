@@ -73,3 +73,5 @@ time_measured,wind_speed_measured,wind_gust_measured,wind_direction_measured,win
 2027-01-01 16:25:00,2.5,4.3,NE,49
 2027-01-01 16:30:00,2.5,4.3,NE,45
 2027-01-01 16:35:00,2.5,4.3,NE,52
+2027-01-02 09:00:01,0.0,0.0,NNW,328
+2027-01-02 09:05:01,0.0,0.0,NW,325
